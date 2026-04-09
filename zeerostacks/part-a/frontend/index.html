@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Zeerostock — Inventory Search</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">
+      <span class="logo-mark">Z</span>
+      <span class="logo-text">Zeerostock</span>
+    </div>
+    <p class="tagline">Find surplus inventory across suppliers</p>
+  </header>
+
+  <main class="container">
+    <section class="search-panel">
+      <div class="search-row">
+        <div class="field">
+          <label for="q">Product name</label>
+          <input type="text" id="q" placeholder="e.g. chair, desk, keyboard…" />
+        </div>
+        <div class="field">
+          <label for="category">Category</label>
+          <select id="category">
+            <option value="">All categories</option>
+            <option value="Furniture">Furniture</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Stationery">Stationery</option>
+          </select>
+        </div>
+        <div class="field field--price">
+          <label>Price range (₹)</label>
+          <div class="price-inputs">
+            <input type="number" id="minPrice" placeholder="Min" min="0" />
+            <span class="sep">–</span>
+            <input type="number" id="maxPrice" placeholder="Max" min="0" />
+          </div>
+        </div>
+        <button id="searchBtn" class="btn-search">Search</button>
+      </div>
+      <div id="errorMsg" class="error-msg" hidden></div>
+    </section>
+
+    <section class="results-section">
+      <div id="resultsMeta" class="results-meta" hidden></div>
+      <div id="resultsArea"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

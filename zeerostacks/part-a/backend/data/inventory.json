@@ -1,0 +1,17 @@
+[
+  { "id": 1, "productName": "Office Chair", "category": "Furniture", "price": 120, "supplier": "ABC Traders" },
+  { "id": 2, "productName": "Standing Desk", "category": "Furniture", "price": 350, "supplier": "ABC Traders" },
+  { "id": 3, "productName": "Laptop Stand", "category": "Electronics", "price": 45, "supplier": "TechZone" },
+  { "id": 4, "productName": "Mechanical Keyboard", "category": "Electronics", "price": 89, "supplier": "TechZone" },
+  { "id": 5, "productName": "USB-C Hub", "category": "Electronics", "price": 35, "supplier": "GadgetHub" },
+  { "id": 6, "productName": "Whiteboard", "category": "Stationery", "price": 75, "supplier": "OfficeSupplyCo" },
+  { "id": 7, "productName": "Marker Set", "category": "Stationery", "price": 12, "supplier": "OfficeSupplyCo" },
+  { "id": 8, "productName": "Filing Cabinet", "category": "Furniture", "price": 200, "supplier": "ABC Traders" },
+  { "id": 9, "productName": "Wireless Mouse", "category": "Electronics", "price": 29, "supplier": "TechZone" },
+  { "id": 10, "productName": "Monitor Arm", "category": "Electronics", "price": 65, "supplier": "GadgetHub" },
+  { "id": 11, "productName": "Notebook Pack", "category": "Stationery", "price": 18, "supplier": "OfficeSupplyCo" },
+  { "id": 12, "productName": "Ergonomic Footrest", "category": "Furniture", "price": 55, "supplier": "ErgoCo" },
+  { "id": 13, "productName": "Cable Organizer", "category": "Electronics", "price": 15, "supplier": "GadgetHub" },
+  { "id": 14, "productName": "Bookshelf", "category": "Furniture", "price": 180, "supplier": "ABC Traders" },
+  { "id": 15, "productName": "Sticky Notes Bulk", "category": "Stationery", "price": 22, "supplier": "OfficeSupplyCo" }
+]

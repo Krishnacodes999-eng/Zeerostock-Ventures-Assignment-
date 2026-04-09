@@ -1,0 +1,17 @@
+{
+  "name": "zeerostock-inventory-database",
+  "version": "1.0.0",
+  "description": "Inventory Database + APIs for Zeerostock",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "sqlite3": "^5.1.6",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
